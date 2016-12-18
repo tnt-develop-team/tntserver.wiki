@@ -110,3 +110,8 @@ https://ionicframework.com/docs/v2/setup/installation/
 ```
 npm install -g ionic cordova
 ```
+## Install VS Code
+Download the deb version of VSCode here: https://code.visualstudio.com/
+```
+sudo dpkg -i <the .deb file downloaded>
+```
