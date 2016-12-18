@@ -16,6 +16,9 @@ sudo apt-get install oracle-java8-installer
 Set JAVA_HOME
 ```
 nano ~/.profile
+```
+added the following line:
+```
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle/
 ```
 
