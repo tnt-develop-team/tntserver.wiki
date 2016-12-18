@@ -17,7 +17,7 @@ Set JAVA_HOME
 ```
 nano ~/.profile
 ```
-added the following line:
+add the following line:
 ```
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle/
 ```
