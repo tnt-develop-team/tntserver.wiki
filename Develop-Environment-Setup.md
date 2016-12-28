@@ -56,7 +56,10 @@ sudo apt-get update && sudo apt-get install -y docker-engine
 sudo service docker start
 sudo usermod -aG docker $USER
 ```
-Test it: Logout/Login
+Since you changed user group on last command, you need Logout/Login to make it take effect.
+or simply do a reboot using `sudo reboot`
+
+To test docker:
 ```
 docker run hello-world
 ```
