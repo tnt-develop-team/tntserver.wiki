@@ -1,0 +1,1 @@
+This document describes how TntServer project continuous integration works using Travis CI and GitHub
