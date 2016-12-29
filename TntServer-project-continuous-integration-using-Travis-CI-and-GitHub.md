@@ -8,11 +8,17 @@ This document describes how TntServer project continuous integration works using
 CI process takes master branch as the main branch for releases. Each release is tagged using git tag with version number like a.b.c
 
 CI process begins when developer create a pull request. Let's say develop created a pull request which want to merge feature-1 branch into master branch:
+
 1. Travis will start build on the feature-1 branch for validation. If the build failed, CI process ended with failure. Email alert sent out to notify developers.
+
 1. With feature-1 build successful, pull request is validated and developers can merge the pull request on GitHub by clicking the merge button on the pull request page.
+
 1. As pull request merged to master branch, Travis started the build on the master branch. If the build fails, CI process ended. Email alert sent out to notify developers.
+
 1. With successful build on master branch, Travis will:
     1. tag the branch with current version (release tag).
     1. increase the version number and commit the version file, push it to master branch
+
 1. Once release tag is created, Travis started build on the release tag, if the build failed, CI process stopped. Email alert sent out to notify developers.
+
 1. With successful build on the release tag, Travis will start the deployment process which will finally push the jar to the GitHub [release page](https://github.com/tnt-develop-team/tntserver/releases) 
