@@ -24,3 +24,9 @@ CI process begins when developer create a pull request. Let's say develop create
 1. With successful build on the release tag, Travis will start the deployment process which will finally push the jar to the GitHub [release page](https://github.com/tnt-develop-team/tntserver/releases) 
 
 1. Once release to GitHub finished, a curl request will be sent to prod jenkins, prod jenkins will download the released jar file and restart prod service (not implemented)
+
+## How to setup Travis CI
+
+1. Create Travis CI account with GitHub. Simply use sign in by GitHub, then following the steps to import repository
+
+1. In order to allow Travis commit/push back to GitHub, [configure a access token in GitHub](https://help.github.com/articles/creating-an-access-token-for-command-line-use/)
