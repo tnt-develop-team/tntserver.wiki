@@ -30,3 +30,5 @@ CI process begins when developer create a pull request. Let's say develop create
 1. Create Travis CI account with GitHub. Simply use sign in by GitHub, then following the steps to import repository
 
 1. In order to allow Travis commit/push back to GitHub, [configure a access token in GitHub](https://help.github.com/articles/creating-an-access-token-for-command-line-use/)
+
+1. In Travis CI, define variables in repository settings: ![Travis CI variables](https://docs.travis-ci.com/images/settings-env-vars.png)
