@@ -22,3 +22,5 @@ CI process begins when developer create a pull request. Let's say develop create
 1. Once release tag is created, Travis started build on the release tag, if the build failed, CI process stopped. Email alert sent out to notify developers.
 
 1. With successful build on the release tag, Travis will start the deployment process which will finally push the jar to the GitHub [release page](https://github.com/tnt-develop-team/tntserver/releases) 
+
+1. Once release to GitHub finished, a curl request will be sent to prod jenkins, prod jenkins will download the released jar file and restart prod service (not implemented)
