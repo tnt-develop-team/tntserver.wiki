@@ -7,5 +7,24 @@ refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntser
 ## Install docker-compose
 refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntserver/wiki/Develop-Environment-Setup): section **Install Docker-compose**
 ## Setup Jenkins Docker
-### Prepare https certificate
+Jenkins is used to download release jar and restart tntserver to reload it.
+Jenkins is hosted in docker container and https is used for protection.
+To setup the jenkins server:
+* Prepare key store for https certificate
+```
+cd ~
+mkdir jenkins_home
+cd jenkins_home
+keytool -genkey -keyalg RSA -alias selfsigned -keystore jenkins_keystore.jks -storepass $JENKINS_KEY_PASS -keysize 4096
+```
+The last command will create a self signed key store file in the jenkins_home folder. Password is set by the environment variable.
+
+* Create Jenkins container
+```
+docker run --name prod_jenkins -v /home/tntuser/jenkins_home:/var/jenkins_home -p 8443:8443 jenkins --httpPort=-1 --httpsPort=8443 --httpsKeyStore=/var/jenkins_home/jenkins_keystore.jks --httpsKeyStorePassword=$JENKINS_KEY_PASS
+```
+The command created a docker container named prod_jenkins which runs jenkins server.
+* Create linux daemon(service) to start/stop container with OS
+ 
+
 
