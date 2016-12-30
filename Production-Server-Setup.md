@@ -6,3 +6,6 @@ refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntser
 refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntserver/wiki/Develop-Environment-Setup): section **Install Docker**
 ## Install docker-compose
 refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntserver/wiki/Develop-Environment-Setup): section **Install Docker-compose**
+## Setup Jenkins Docker
+### Prepare https certificate
+
