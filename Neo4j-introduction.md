@@ -17,4 +17,26 @@ Here is some basic command:
 
 ![Graph Database vs. Relational Database](https://docs.google.com/uc?id=0B30rTy6MoHEBbmc5aV9HSGgyd1U)
 
-![Graph Database vs. Relational Database](https://docs.google.com/uc?id=0B30rTy6MoHEBdHROaW5IeEhVckE)
+![Graph Database vs. Document Database](https://docs.google.com/uc?id=0B30rTy6MoHEBdHROaW5IeEhVckE)
+
+![Partner and Vukotic's Experiment](https://docs.google.com/uc?id=0B30rTy6MoHEBbGhwX0M1ZW0ycWM)
+
+![Building Block 1: node](https://docs.google.com/uc?id=0B30rTy6MoHEBcS1SYjZPZzhWMHM)
+
+![What is Cypher](https://docs.google.com/uc?id=0B30rTy6MoHEBZFpxdjJEaFA2ZTg)
+
+![A Document](https://docs.google.com/uc?id=0B30rTy6MoHEBeUY0aWdqVzFHcWs)
+
+![Documents](https://docs.google.com/uc?id=0B30rTy6MoHEBZGttelNIT0VSRm8)
+
+![Document database](https://docs.google.com/uc?id=0B30rTy6MoHEBaVlKN2RfWHdPaUU)
+
+![A Social Graph](https://docs.google.com/uc?id=0B30rTy6MoHEBcGRCQXhnX2dCZ0k)
+
+![A Social Graph](https://docs.google.com/uc?id=0B30rTy6MoHEBaEtGTUdhMTR1ek0)
+
+![Security](https://docs.google.com/uc?id=0B30rTy6MoHEBak5Gb0RUNHVZUkU)
+
+![Security](https://docs.google.com/uc?id=0B30rTy6MoHEBak5Gb0RUNHVZUkU)
+
+![Logistics](https://docs.google.com/uc?id=0B30rTy6MoHEBU3YtYVRiRUJpYW8)
