@@ -25,6 +25,33 @@ docker run --name prod_jenkins -v /home/tntuser/jenkins_home:/var/jenkins_home -
 ```
 The command created a docker container named prod_jenkins which runs jenkins server.
 * Create linux daemon(service) to start/stop container with OS
+```
+sudo nano /lib/systemd/system/jenkins.service
+```
+Here is the file content:
+```
+[Unit]
+Description=Start Jenkins dockers for production delployment
+Documentation=see wiki 
+After=docker.service
+Requires=docker.service
+
+[Service]
+ExecStart=/usr/bin/docker start prod_jenkins
+ExecStop=/usr/bin/docker stop prod_jenkins
+RemainAfterExit=yes 
+
+[Install]
+WantedBy=multi-user.target
+```
+Enable the service and restart it
+```
+sudo systemctl enable jenkins.service
+sudo systemctl daemon-reload && sudo service jenkins restart
+```
+Then you can access jenkins using https://ip:8443/
+
+
  
 
 
