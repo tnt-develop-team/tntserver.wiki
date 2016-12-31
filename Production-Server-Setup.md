@@ -42,6 +42,9 @@ sudo /etc/init.d/jenkins start
 ```
 Then you can access jenkins using https://ip:8443/
 
+## Prepare for TnT Server structure
+
+
 
  
 
