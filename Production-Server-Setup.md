@@ -7,24 +7,23 @@ refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntser
 ## Install docker-compose
 refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntserver/wiki/Develop-Environment-Setup): section **Install Docker-compose**
 ## Setup Jenkins
-Install Jenkins refer [this](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubunt) for details. Here is brief command:
+Jenkins is used to download release jar and restart tntserver to reload it.
+Https is used for protection.
+* Install Jenkins refer [this](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubunt) for details. Here is brief command:
 ```
 wget -q -O - https://pkg.jenkins.io/debian/jenkins-ci.org.key | sudo apt-key add -
 sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
 sudo apt-get update
 sudo apt-get install jenkins
 ```
-Jenkins is used to download release jar and restart tntserver to reload it.
-Jenkins is hosted in docker container and https is used for protection.
-To setup the jenkins server:
 * Prepare key store for https certificate
 ```
 cd ~
-mkdir jenkins_home
-cd jenkins_home
-keytool -genkey -keyalg RSA -alias selfsigned -keystore jenkins_keystore.jks -storepass $JENKINS_KEY_PASS -keysize 4096
+keytool -genkey -keyalg RSA -alias selfsigned -keystore jenkins_keystore.jks -storepass ****** -keysize 4096
 ```
-The last command will create a self signed key store file in the jenkins_home folder. Password is set by the environment variable.
+The last command will create a self signed key store file (jenkins_keystore.jks) in the home folder. ****** is the password.
+
+* Configure Jenkins with Https
 
 * Create Jenkins container
 ```
