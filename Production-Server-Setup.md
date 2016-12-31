@@ -6,7 +6,14 @@ refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntser
 refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntserver/wiki/Develop-Environment-Setup): section **Install Docker**
 ## Install docker-compose
 refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntserver/wiki/Develop-Environment-Setup): section **Install Docker-compose**
-## Setup Jenkins Docker
+## Setup Jenkins
+Install Jenkins refer [this](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubunt) for details. Here is brief command:
+```
+wget -q -O - https://pkg.jenkins.io/debian/jenkins-ci.org.key | sudo apt-key add -
+sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
+sudo apt-get update
+sudo apt-get install jenkins
+```
 Jenkins is used to download release jar and restart tntserver to reload it.
 Jenkins is hosted in docker container and https is used for protection.
 To setup the jenkins server:
