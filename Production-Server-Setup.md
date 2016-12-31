@@ -24,36 +24,21 @@ keytool -genkey -keyalg RSA -alias selfsigned -keystore jenkins_keystore.jks -st
 The last command will create a self signed key store file (jenkins_keystore.jks) in the home folder. ****** is the password.
 
 * Configure Jenkins with Https
-
-* Create Jenkins container
 ```
-docker run --name prod_jenkins -v /home/tntuser/jenkins_home:/var/jenkins_home -p 8443:8443 jenkins --httpPort=-1 --httpsPort=8443 --httpsKeyStore=/var/jenkins_home/jenkins_keystore.jks --httpsKeyStorePassword=$JENKINS_KEY_PASS
+sudo /etc/init.d/jenkins stop
+sudo cp ~/jenkins_keystore.jks /var/lib/jenkins/
+sudo chown jenkins /var/lib/jenkins/jenkins_keystore.jks
+sudo chgrp jenkins /var/lib/jenkins/jenkins_keystore.jks
+sudo nano /etc/default/jenkins
 ```
-The command created a docker container named prod_jenkins which runs jenkins server.
-* Create linux daemon(service) to start/stop container with OS
+Change the file content, change the JENKINS_ARGS value:
 ```
-sudo nano /lib/systemd/system/jenkins.service
+JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=-1 --httpsPort=8443 --httpsKeyStore=$JENKINS_HOME/jenkins_keystore.jks --httpsKeyStorePassword=******"
 ```
-Here is the file content:
+Here ****** is the key store password
+Then start jenkins
 ```
-[Unit]
-Description=Start Jenkins dockers for production delployment
-Documentation=see wiki 
-After=docker.service
-Requires=docker.service
-
-[Service]
-ExecStart=/usr/bin/docker start prod_jenkins
-ExecStop=/usr/bin/docker stop prod_jenkins
-RemainAfterExit=yes 
-
-[Install]
-WantedBy=multi-user.target
-```
-Enable the service and restart it
-```
-sudo systemctl enable jenkins.service
-sudo systemctl daemon-reload && sudo service jenkins restart
+sudo /etc/init.d/jenkins start
 ```
 Then you can access jenkins using https://ip:8443/
 
