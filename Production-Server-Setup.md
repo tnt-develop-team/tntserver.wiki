@@ -16,14 +16,14 @@ sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sour
 sudo apt-get update
 sudo apt-get install jenkins
 ```
-### Prepare key store for https certificate
+### * Prepare key store for https certificate
 ```
 cd ~
 keytool -genkey -keyalg RSA -alias selfsigned -keystore jenkins_keystore.jks -storepass ****** -keysize 4096
 ```
 The last command will create a self signed key store file (jenkins_keystore.jks) in the home folder. ****** is the password.
 
-### Configure Jenkins with Https
+### * Configure Jenkins with Https
 ```
 sudo /etc/init.d/jenkins stop
 sudo cp ~/jenkins_keystore.jks /var/lib/jenkins/
