@@ -9,7 +9,7 @@ refer the [Develop Environment Setup](https://github.com/tnt-develop-team/tntser
 ## Setup Jenkins
 Jenkins is used to download release jar and restart tntserver to reload it.
 Https is used for protection.
-### Install Jenkins refer [this](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubunt) for details. Here is brief command:
+* ### Install Jenkins refer [this](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubunt) for details. Here is brief command:
 ```
 wget -q -O - https://pkg.jenkins.io/debian/jenkins-ci.org.key | sudo apt-key add -
 sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
