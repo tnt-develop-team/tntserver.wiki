@@ -26,4 +26,5 @@
 * **Tavis-CI**
 
 ## U-Z
+* **VS Code**
 * **zsh**
