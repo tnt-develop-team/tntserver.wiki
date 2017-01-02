@@ -13,7 +13,7 @@
 * **IntelliJ Idea** - Integrated Development Environment (IDE)
 * **Ionic2**
 * **JDK** - Java Development Kit
-* **Jenkins**
+* **Jenkins** - is an open source automation server written in Java.([wiki](https://en.wikipedia.org/wiki/Jenkins_(software)))
 
 ## M-P
 * **Node.js**
