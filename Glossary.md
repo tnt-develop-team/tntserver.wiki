@@ -1,34 +1,29 @@
-### A-D
-***
+## A-D
 * **Build Essential**
 * **Docker**
 * **Docker Composer**
 
-### E-H
-***
+## E-H
 * **Git** - is a version control system (VCS) for tracking changes in computer files and coordinating work on those files among multiple people. ([wiki](https://en.wikipedia.org/wiki/Git))
 * **GitHub** - is a web-based Git repository hosting service. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features.([wiki](https://en.wikipedia.org/wiki/GitHub))
 * **Gradle**
 * **Groovy**
 
-### I-L
-***
+## I-L
 * **IntelliJ Idea** - Integrated Development Environment (IDE)
 * **Ionic2**
 * **JDK** - Java Development Kit
 * **Jenkins**
 
-### M-P
-***
+## M-P
 * **Node.js**
 * **Noe4J**
 
-### Q-T
-***
+## Q-T
 * **Spike**
 * **Spoke**
 * **Spring Boot**
 * **Tavis-CI**
 
-### U-Z
+## U-Z
 * **zsh**
