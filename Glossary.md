@@ -6,8 +6,8 @@
 ## E-H
 * **Git** - is a version control system (VCS) for tracking changes in computer files and coordinating work on those files among multiple people. ([wiki](https://en.wikipedia.org/wiki/Git))
 * **GitHub** - is a web-based Git repository hosting service. It offers all of the distributed version control and source code management (SCM) functionality of Git as well as adding its own features.([wiki](https://en.wikipedia.org/wiki/GitHub))
-* **Gradle** Gradle is an open source build automation system that builds upon the concepts of Apache Ant and Apache Maven and introduces a Groovy-based domain-specific language (DSL) instead of the XML form used by Apache Maven of declaring the project configuration. [wiki](https://en.wikipedia.org/wiki/Gradle) [official site](https://gradle.org/)
-* **Groovy**
+* **Gradle** - Gradle is an open source build automation system that builds upon the concepts of Apache Ant and Apache Maven and introduces a Groovy-based domain-specific language (DSL) instead of the XML form used by Apache Maven of declaring the project configuration. [wiki](https://en.wikipedia.org/wiki/Gradle) and [official site](https://gradle.org/)
+* **Groovy** - Apache Groovy is a powerful, optionally typed and dynamic language, with static-typing and static compilation capabilities, for the Java platform aimed at improving developer productivity thanks to a concise, familiar and easy to learn syntax. [offical site](http://www.groovy-lang.org/)
 
 ## I-L
 * **IntelliJ Idea** - Integrated Development Environment (IDE)
