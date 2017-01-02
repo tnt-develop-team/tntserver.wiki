@@ -11,18 +11,18 @@
 
 ## I-L
 * **IntelliJ Idea** - Integrated Development Environment (IDE)
-* **Ionic2**
+* **Ionic2** - a complete open-source SDK for hybrid mobile app development.
 * **JDK** - Java Development Kit
 * **Jenkins** - is an open source automation server written in Java.([wiki](https://en.wikipedia.org/wiki/Jenkins_(software)))
 
 ## M-P
-* **Node.js**
-* **Noe4J**
+* **Node.js** -an open-source, cross-platform JavaScript runtime environment for developing a diverse variety of tools and applications.
+* **Noe4J** -a graph database management system developed by Neo Technology, Inc.
 
 ## Q-T
-* **Spike**
-* **Spoke**
-* **Spring Boot**
+* **Spike** -a product-testing method that is used to determine how much work will be required to solve or work around a software issue.
+* **Spoke** -a testing and specification framework for Java and Groovy applications.
+* **Spring Boot** -helps you get Spring framework project done faster. 
 * **Tavis-CI** - is one of the Continuous Integration tools supported by GitHub.([Why is it?](https://github.com/tnt-develop-team/tntserver/wiki/TntServer-project-continuous-integration-using-Travis-CI-and-GitHub))
 
 ## U-Z
