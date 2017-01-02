@@ -23,7 +23,7 @@
 * **Spike**
 * **Spoke**
 * **Spring Boot**
-* **Tavis-CI** - is one of the Continuous Integration tools supported by GitHub.[Why we chose it](https://github.com/tnt-develop-team/tntserver/wiki/TntServer-project-continuous-integration-using-Travis-CI-and-GitHub)
+* **Tavis-CI** - is one of the Continuous Integration tools supported by GitHub.([Why is it?](https://github.com/tnt-develop-team/tntserver/wiki/TntServer-project-continuous-integration-using-Travis-CI-and-GitHub))
 
 ## U-Z
 * **VS Code**
