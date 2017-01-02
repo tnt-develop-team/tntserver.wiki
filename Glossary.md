@@ -1,7 +1,7 @@
 ## A-D
 * **Build Essential**
-* **Docker**
-* **Docker Composer**
+* **Docker** - Docker containers wrap a piece of software in a complete file system that contains everything needed to run
+* **Docker Compose** -a tool for defining and running multi-container Docker applications.
 
 ## E-H
 * **Git** - is a version control system (VCS) for tracking changes in computer files and coordinating work on those files among multiple people. ([wiki](https://en.wikipedia.org/wiki/Git))
