@@ -83,14 +83,6 @@ https://github.com/robbyrussell/oh-my-zsh
 sudo apt-get install zsh
 sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 ```
-If not exist, added the nvm to zsh, lines to .zshrc
-```
-export NVM_DIR="/home/[your user name]/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
-```
-here
-
-
 ## install nodejs via nvm, refer https://github.com/creationix/nvm
 ```
 wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash
@@ -110,6 +102,14 @@ npm -v
 each time before use nodejs
 ```
 nvm use 6.9.2
+```
+
+** Troubleshoot hint
+If you nvm is not working under zsh,
+Check the .zshrc for the following code:
+```
+export NVM_DIR="/home/[your user name]/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
 ```
 
 ## Install Ionic2
