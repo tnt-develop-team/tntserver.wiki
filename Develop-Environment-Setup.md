@@ -83,11 +83,12 @@ https://github.com/robbyrussell/oh-my-zsh
 sudo apt-get install zsh
 sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 ```
-added the nvm to zsh, lines to .zshrc
+If not exist, added the nvm to zsh, lines to .zshrc
 ```
-export NVM_DIR="/home/lihe/.nvm"
+export NVM_DIR="/home/[your user name]/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
 ```
+here
 
 
 ## install nodejs via nvm, refer https://github.com/creationix/nvm
