@@ -7,9 +7,10 @@ docker container just like a running vm, which contains user data. you can start
 the user data will exists in the container until you remove the container using command.
 In our project, we remove the container when all tests finishes to wipe out all user data avoid the impact of dirty user data.
 Here is some basic command:
-`docker images` - list all images on you machine.
-`docker ps` - list all running containers on your machine.
-`docker ps -a ` : to list all docker containers including stopped containers
+
+* `docker images` - list all images on you machine.
+* `docker ps` - list all running containers on your machine.
+* `docker ps -a ` : to list all docker containers including stopped containers
 
 ##Research on the Neo4J management Web: http://localhost:7474/
 
