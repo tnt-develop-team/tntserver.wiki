@@ -45,4 +45,4 @@ Here is some basic command:
 
 ![Logistics](https://docs.google.com/uc?id=0B30rTy6MoHEBU3YtYVRiRUJpYW8)
 
-http://www.google.com/url?q=http%3A%2F%2Fwww.slideshare.net%2FMDavidAllen1%2Ffamily-tree-of-data-provenance-and-neo4j-46405323&sa=D&sntz=1&usg=AFQjCNGOwzPAqQu_Rz8Fo540AX8y1YnhEA
+http://www.slideshare.net/MDavidAllen1/family-tree-of-data-provenance-and-neo4j-46405323
