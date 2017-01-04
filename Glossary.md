@@ -27,4 +27,4 @@
 
 ## U-Z
 * **VS Code** - Visual Studio Code, Microsoft sponsored opensource IDE.
-* **zsh** - Zsh is a shell designed for interactive use, although it is also a powerful scripting language. [official site)(http://www.zsh.org/)
+* **zsh** - Zsh is a shell designed for interactive use, although it is also a powerful scripting language. ([official site](http://www.zsh.org/))
