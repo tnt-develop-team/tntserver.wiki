@@ -5,4 +5,3 @@
 ## [Neo4j Introduction](https://github.com/tnt-develop-team/tntserver/wiki/Neo4j Introduction)
 ## [Production Server Setup](https://github.com/tnt-develop-team/tntserver/wiki/Production-Server-Setup)
 ## [Glossary](https://github.com/tnt-develop-team/tntserver/wiki/Glossary)
-## [Waffle.io](https://waffle.io/tnt-develop-team/tntserver)
