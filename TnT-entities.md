@@ -18,6 +18,7 @@
 * list<images>
 
 ###Relation
+* Owner -> User
 
 ## Offer
 * id
