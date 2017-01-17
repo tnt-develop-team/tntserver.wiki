@@ -5,6 +5,7 @@
 * firstName
 * lastName
 * email 
+
 ### Relation
 * Own -> Tool
 * Create -> Offer
@@ -16,11 +17,14 @@
 * description
 * list<images>
 
+###Relation
+
 ## Offer
 * id
 * dateCreated  - offer created time
 * expireDate - (not in version 1)
 * location 
+
 ### Relation
 * Provider -> User
 * Item -> Tool
@@ -29,6 +33,7 @@
 * id
 * dateCreated 
 * deliveryMethod: Pickup/Delivery ...
+
 ### Relation
 * Creator -> User (borrower)
 * Origin -> Offer
