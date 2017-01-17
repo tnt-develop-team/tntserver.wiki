@@ -17,7 +17,7 @@
 * description
 * list<images>
 
-###Relation
+#### Relation
 * Owner -> User
 
 ## Offer
@@ -26,7 +26,7 @@
 * expireDate - (not in version 1)
 * location 
 
-### Relation
+#### Relation
 * Provider -> User
 * Item -> Tool
 
@@ -35,6 +35,6 @@
 * dateCreated 
 * deliveryMethod: Pickup/Delivery ...
 
-### Relation
+#### Relation
 * Creator -> User (borrower)
 * Origin -> Offer
