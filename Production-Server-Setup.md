@@ -52,10 +52,10 @@ TnT Server files are put in the /home/tntuser/tntserver
 
 * Create deploy script for jenkins
 
-`
+```
 cd ~/tntserver
 nano tntserver_deploy.sh
-` 
+``` 
 paste file content from git prod_scripts folder
 
 * change file permission
