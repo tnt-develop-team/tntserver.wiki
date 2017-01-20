@@ -46,10 +46,12 @@ Then you can access jenkins using https://ip:8443/
 TnT Server files are put in the /home/tntuser/tntserver
 
 * Create folder structure
+
 `mkdir ~/tntserver`
 
 
 * Create deploy script for jenkins
+
 `
 cd ~/tntserver
 nano tntserver_deploy.sh
@@ -57,6 +59,7 @@ nano tntserver_deploy.sh
 paste file content from git prod_scripts folder
 
 * change file permission
+
 `
 chmod 755 tntserver_deploy.sh
 `
