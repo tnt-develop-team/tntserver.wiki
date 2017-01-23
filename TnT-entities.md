@@ -7,6 +7,7 @@
 * email 
 
 #### Relation
+* startNode, endNode, type?
 * Own -> Tool
 * Create -> Offer
 * Place -> Order
