@@ -24,6 +24,8 @@
 ## Offer
 * id
 * price
+* startDate
+* endDate
 * dateCreated  - offer created time
 * expireDate - (not in version 1)
 * location 
