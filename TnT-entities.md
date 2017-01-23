@@ -16,7 +16,7 @@
 * id
 * name
 * description
-* list<images>
+* image
 
 #### Relation
 * Owner -> User
