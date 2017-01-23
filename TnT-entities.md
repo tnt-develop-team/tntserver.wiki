@@ -26,9 +26,7 @@
 * price
 * startDate
 * endDate
-* dateCreated  - offer created time
-* expireDate - (not in version 1)
-* location 
+* note
 
 #### Relation
 * Provider -> User
@@ -37,7 +35,7 @@
 ## Order(Lease)
 * id
 * dateCreated 
-* deliveryMethod: Pickup/Delivery ...
+* note
 
 #### Relation
 * Creator -> User (borrower)
