@@ -16,17 +16,24 @@
 * id
 * name
 * description
-* image
+* image(url)
+* visible
+* categoryid 
+* dateCreated
+* dateUpdated
 
 #### Relation
 * Owner -> User
 
 ## Offer
 * id
+* offerType
 * price
 * startDate
 * endDate
 * note
+* dateCreated
+* dateUpdated
 
 #### Relation
 * Provider -> User
@@ -36,6 +43,8 @@
 * id
 * dateCreated 
 * note
+* dateCreated
+* dateUpdated
 
 #### Relation
 * Creator -> User (borrower)
