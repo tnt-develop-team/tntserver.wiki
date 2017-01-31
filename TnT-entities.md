@@ -5,6 +5,7 @@
 * firstName
 * lastName
 * email 
+* StormPathHref 
 * valid
 * dateCreated
 * dateUpdated
