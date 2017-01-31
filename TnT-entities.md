@@ -5,6 +5,9 @@
 * firstName
 * lastName
 * email 
+* valid
+* dateCreated
+* dateUpdated
 
 #### Relation
 * startNode, endNode, type?
@@ -28,10 +31,12 @@
 ## Offer
 * id
 * offerType
+* toolid
 * price
 * startDate
 * endDate
 * note
+* valid
 * dateCreated
 * dateUpdated
 
@@ -41,8 +46,9 @@
 
 ## Order(Lease)
 * id
-* dateCreated 
+* offerid 
 * note
+* valid
 * dateCreated
 * dateUpdated
 
