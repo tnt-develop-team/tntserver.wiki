@@ -22,7 +22,6 @@
 * description
 * image(url)
 * visible
-* categoryid 
 * dateCreated
 * dateUpdated
 
@@ -37,7 +36,9 @@
 * startDate
 * endDate
 * note
-* valid
+* ProviderUserID
+* ConsumerUserID
+* Status
 * dateCreated
 * dateUpdated
 
