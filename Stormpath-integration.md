@@ -94,5 +94,5 @@ GET https://tnt.apps.stormpath.io/register
 
 * Create New Account
 
-| Action | POST https://tnt.apps.stormpath.io/register |
-| Header | Content-Type: application/json |
+Action | POST https://tnt.apps.stormpath.io/register 
+Header | Content-Type: application/json
