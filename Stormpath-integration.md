@@ -94,7 +94,7 @@ GET https://tnt.apps.stormpath.io/register
 
 Header: `Accept: application/json`
 
-## Create New Account
+### Create New Account
 
 POST https://tnt.apps.stormpath.io/register
 
@@ -117,3 +117,14 @@ Body:
 GET https://tnt.apps.stormpath.io/login
 
 Header: `Accept: application/json`
+
+### OAuth 2.0 Login 
+
+POST https://tnt.apps.stormpath.io/oauth/token
+
+Header: 
+`Accept: application/json`
+`Content-Type: application/x-www-form-urlencoded`
+
+Body:
+`grant_type=password&username={username}&password={password}`
