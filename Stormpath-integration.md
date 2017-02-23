@@ -91,12 +91,15 @@ Only a subset of api list here. For full details check [Stormpath Client API Gui
 * Get Registration View Model
 
 GET https://tnt.apps.stormpath.io/register
+
 Header: `Accept: application/json`
 
 * Create New Account
 
 POST https://tnt.apps.stormpath.io/register
+
 Header: Content-Type: application/json
+
 Body:
 
 ```json
