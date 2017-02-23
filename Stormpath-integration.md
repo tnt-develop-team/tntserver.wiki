@@ -14,7 +14,9 @@ Quote form Stormpath:
 
 ### How an application uses JWT to verify the authenticity of a user.
 
-![How](pictures/application_jwt.png)
+![Application use JWT](pictures/application_jwt.png)
+
+
 Token based configuration
 
 Stormpath settings:
