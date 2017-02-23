@@ -93,6 +93,7 @@ Only a subset of api list here. For full details check [Stormpath Client API Gui
 GET https://tnt.apps.stormpath.io/register
 
 * Create New Account
+
 Markdown | Less | Pretty
 --- | --- | ---
 *Still* | `renders` | **nicely**
