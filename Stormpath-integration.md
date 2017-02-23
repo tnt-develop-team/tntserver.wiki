@@ -123,8 +123,10 @@ Header: `Accept: application/json`
 POST https://tnt.apps.stormpath.io/oauth/token
 
 Header: 
-`Accept: application/json`
-`Content-Type: application/x-www-form-urlencoded`
+```
+Accept: application/json
+Content-Type: application/x-www-form-urlencoded
+```
 
 Body:
 `grant_type=password&username={username}&password={password}`
