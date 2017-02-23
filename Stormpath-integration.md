@@ -86,3 +86,12 @@ Example response:
 ## Stormpath client api
 
 Only a subset of api list here. For full details check [Stormpath Client API Guide](https://docs.stormpath.com/client-api/product-guide/latest/index.html)
+
+### User registration
+* Get Registration View Model
+
+GET https://tnt.apps.stormpath.io/register
+
+* Create New Account
+
+POST https://tnt.apps.stormpath.io/register  
