@@ -37,9 +37,9 @@ Accept: application/json
 Content-Type: application/x-www-form-urlencoded
 Host: tnt.apps.stormpath.io
 
-grant_type=password&username=<username>&password=<password>
+grant_type=password&username={username}&password={password}
 ```
-here <username>, <password> is URL encoded username and password
+here {username}, {password} is URL encoded username and password
 
 example response:
 response status code: 200 OK
