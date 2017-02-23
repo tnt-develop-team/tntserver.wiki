@@ -91,16 +91,19 @@ Only a subset of api list here. For full details check [Stormpath Client API Gui
 * Get Registration View Model
 
 GET https://tnt.apps.stormpath.io/register
+Header: `Accept: application/json`
 
 * Create New Account
 
-Action| POST 
---- | --- 
-URL | https://tnt.apps.stormpath.io/register
-Header | Content-Type: application/json
-Body | `{`
-     | `  "email": "lchen@tcfbank.com",`
-     | `  "password": "Apassw0rd!1234",`
-     | `  "givenName": "AAP",`
-     | `  "surname": "Zhang"`
-     | `}`
+POST https://tnt.apps.stormpath.io/register
+Header: Content-Type: application/json
+Body:
+
+```json
+{
+  "email": "lchen@tcfbank.com",
+  "password": "Apassw0rd!1234",
+  "givenName": "AAP",
+  "surname": "Zhang"
+}
+```
