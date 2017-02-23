@@ -1,4 +1,4 @@
-## Brief introduction about token based authentication and authorization
+# Brief introduction about token based authentication and authorization
 
 Quote form Stormpath:
 
@@ -8,26 +8,26 @@ Quote form Stormpath:
 
 > Stormpath’s approach to token-based authentication has two elements: JSON Web Tokens (JWTs) for authentication, and OAuth 2.0 for authorization.
 
-## JWT (Json Web Token)
+# JWT (Json Web Token)
 
 > A JSON Web Token (JWT) is a JSON object that is defined in RFC 7519 as a safe way to represent a set of information between two parties. The token is composed of a header, a payload, and a signature. 
 
 see [here](https://jwt.io/) for how JWT token is constructed.
 
-### How an application uses JWT to verify the authenticity of a user.
+## How an application uses JWT to verify the authenticity of a user.
 
 ![Application use JWT](pictures/application_jwt.png)
 
 
-## Using token based authentication and authorization with stormpath
+# Using token based authentication and authorization with stormpath
 
-### Stormpath settings:
+## Stormpath settings:
 
 * login to [Stormpath](https://api.stormpath.com/login), our tenant is narrow-boar
 * find out DNS Label
 * Applications->Tnt->Policies->Client API, there is an DNS Label shows there. our DNS Labeled host is tnt.apps.stormpath.io
 
-### Authenticate using username/password to get the tokens:
+## Authenticate using username/password to get the tokens:
 
 POST to https://tnt.apps.stormpath.io/oauth/token
 
@@ -52,7 +52,7 @@ response status code: 200 OK
 }
 ```
 
-### Use token to access authorized resouce
+## Use token to access authorized resource
 
 GET https://tnt.apps.stormpath.io/me
 
@@ -83,18 +83,18 @@ Example response:
 }
 ```
 
-## Stormpath client api
+# Stormpath client api
 
 Only a subset of api list here. For full details check [Stormpath Client API Guide](https://docs.stormpath.com/client-api/product-guide/latest/index.html)
 
-### User registration
-**Get Registration View Model**
+## User registration
+### Get Registration View Model
 
 GET https://tnt.apps.stormpath.io/register
 
 Header: `Accept: application/json`
 
-**Create New Account**
+## Create New Account
 
 POST https://tnt.apps.stormpath.io/register
 
@@ -111,8 +111,8 @@ Body:
 }
 ```
 
-### Authentication
-**Get Login View Model**
+## Authentication
+### Get Login View Model
 
 GET https://tnt.apps.stormpath.io/login
 
