@@ -62,3 +62,24 @@ Content-Type: application/json; charset=utf-8
 Authorization: Bearer {access_token}
 Host: tnt.apps.stormpath.io
 ```
+
+Example response:
+```
+{
+  "account": {
+    "href": "https://api.stormpath.com/v1/accounts/5WipdlaenvuV4WYbvnI66O",
+    "createdAt": "2017-01-17T16:55:11.472Z",
+    "modifiedAt": "2017-02-23T15:23:37.916Z",
+    "username": "batman",
+    "email": "htxx2009@gmail.com",
+    "givenName": "Batman",
+    "middleName": "",
+    "surname": "The",
+    "status": "ENABLED",
+    "fullName": "Batman The",
+    "emailVerificationStatus": "UNVERIFIED",
+    "passwordModifiedAt": "2017-02-23T15:22:36.000Z"
+  }
+}
+```
+
