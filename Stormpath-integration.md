@@ -130,3 +130,14 @@ Content-Type: application/x-www-form-urlencoded
 
 Body:
 `grant_type=password&username={username}&password={password}`
+
+## User Context
+
+GET https://tnt.apps.stormpath.io/me
+
+Header:
+```
+Content-Type: application/json; charset=utf-8
+Accept: application/json
+Authorization: Bearer {access_token}
+```
