@@ -98,7 +98,7 @@ Header: `Accept: application/json`
 
 POST https://tnt.apps.stormpath.io/register
 
-Header: Content-Type: application/json
+Header: `Content-Type: application/json`
 
 Body:
 
