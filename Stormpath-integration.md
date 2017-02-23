@@ -141,3 +141,19 @@ Content-Type: application/json; charset=utf-8
 Accept: application/json
 Authorization: Bearer {access_token}
 ```
+
+## Logging Out
+### OAuth 2.0 Logout
+
+POST https://tnt.apps.stormpath.io/oauth/revoke
+
+Header: 
+```
+Accept: application/json
+Content-Type: application/x-www-form-urlencoded; charset=utf-8
+```
+
+Body:
+`token={refresh_token}&token_type_hint=refresh_token`
+or
+`token={access_token}&token_type_hint=access_token`
