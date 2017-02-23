@@ -64,7 +64,7 @@ Host: tnt.apps.stormpath.io
 ```
 
 Example response:
-```
+```json
 {
   "account": {
     "href": "https://api.stormpath.com/v1/accounts/5WipdlaenvuV4WYbvnI66O",
