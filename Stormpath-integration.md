@@ -98,3 +98,9 @@ Action| POST
 --- | --- 
 URL | https://tnt.apps.stormpath.io/register
 Header | Content-Type: application/json
+Body | `{
+  "email": "lchen@tcfbank.com",
+  "password": "Apassw0rd!1234",
+  "givenName": "AAP",
+  "surname": "Zhang"
+}`
