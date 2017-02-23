@@ -88,13 +88,13 @@ Example response:
 Only a subset of api list here. For full details check [Stormpath Client API Guide](https://docs.stormpath.com/client-api/product-guide/latest/index.html)
 
 ### User registration
-* Get Registration View Model
+**Get Registration View Model**
 
 GET https://tnt.apps.stormpath.io/register
 
 Header: `Accept: application/json`
 
-* Create New Account
+**Create New Account**
 
 POST https://tnt.apps.stormpath.io/register
 
@@ -110,3 +110,10 @@ Body:
   "surname": "Zhang"
 }
 ```
+
+### Authentication
+**Get Login View Model**
+
+GET https://tnt.apps.stormpath.io/login
+
+Header: `Accept: application/json`
