@@ -51,3 +51,14 @@ response status code: 200 OK
 "expires_in": 3600
 }
 ```
+
+### Use token to access authorized resouce
+
+GET https://tnt.apps.stormpath.io/me
+
+```
+GET /me HTTP/1.1
+Content-Type: application/json; charset=utf-8
+Authorization: Bearer {access_token}
+Host: tnt.apps.stormpath.io
+```
