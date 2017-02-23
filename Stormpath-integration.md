@@ -12,7 +12,7 @@ Quote form Stormpath:
 
 > A JSON Web Token (JWT) is a JSON object that is defined in RFC 7519 as a safe way to represent a set of information between two parties. The token is composed of a header, a payload, and a signature. 
 
-see [here] for how JWT token is constructed.
+see [here](https://jwt.io/) for how JWT token is constructed.
 
 ### How an application uses JWT to verify the authenticity of a user.
 
