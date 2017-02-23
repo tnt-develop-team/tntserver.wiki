@@ -19,9 +19,9 @@ see [here](https://jwt.io/) for how JWT token is constructed.
 ![Application use JWT](pictures/application_jwt.png)
 
 
-Token based configuration
+## Using token based authentication and authorization with stormpath
 
-Stormpath settings:
+### Stormpath settings:
 
 * login to [Stormpath](https://api.stormpath.com/login), our tenant is narrow-boar
 * find out DNS Label
