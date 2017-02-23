@@ -154,6 +154,10 @@ Content-Type: application/x-www-form-urlencoded; charset=utf-8
 ```
 
 Body:
-`token={refresh_token}&token_type_hint=refresh_token`
+```
+token={refresh_token}&token_type_hint=refresh_token
+```
 or
-`token={access_token}&token_type_hint=access_token`
+```
+token={access_token}&token_type_hint=access_token
+```
