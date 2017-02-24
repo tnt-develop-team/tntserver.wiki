@@ -27,6 +27,8 @@ see [here](https://jwt.io/) for how JWT token is constructed.
 * find out DNS Label
 * Applications->Tnt->Policies->Client API, there is an DNS Label shows there. our DNS Labeled host is tnt.apps.stormpath.io
 
+![stormpath client api policy](pictures/stormpath_client_api_policy.png)
+
 ## Authenticate using username/password to get the tokens:
 
 POST to https://tnt.apps.stormpath.io/oauth/token
