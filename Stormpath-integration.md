@@ -53,7 +53,14 @@ response status code: 200 OK
 "expires_in": 3600
 }
 ```
-
+**Curl command**
+```
+curl -H "application/x-www-form-urlencoded" \
+  -H "accept: application/json" \
+  -X POST \
+  -d "grant_type=password&username={username}&password={password}" \
+  https://tnt.apps.stormpath.io/oauth/token
+```
 ## Use token to access authorized resource
 
 GET https://tnt.apps.stormpath.io/me
@@ -86,7 +93,10 @@ Example response:
 ```
 **Curl command**
 ```
- curl -H "content-type: application/json" -H "accept: application/json" -H "Authorization: Bearer {access_token}" https://tnt.apps.stormpath.io/me
+curl -H "content-type: application/json" \
+  -H "accept: application/json" \
+  -H "Authorization: Bearer {access_token}" \
+  https://tnt.apps.stormpath.io/me
 ```
 
 # Stormpath client api
@@ -100,6 +110,12 @@ GET https://tnt.apps.stormpath.io/register
 
 Header: `Accept: application/json`
 
+**Curl command**
+```
+curl -H "accept: application/json" \
+  https://tnt.apps.stormpath.io/register
+```
+
 ### Create New Account
 
 POST https://tnt.apps.stormpath.io/register
@@ -110,13 +126,19 @@ Body:
 
 ```json
 {
-  "email": "lchen@tcfbank.com",
+  "email": "lchen@some.com",
   "password": "Apassw0rd!1234",
-  "givenName": "AAP",
+  "givenName": "San",
   "surname": "Zhang"
 }
 ```
-
+**Curl command**
+```
+curl -H "content-Type: application/json" \
+  -X POST \
+  -d "{\"email\": \"lchen@some.com\", \"password\": \"Apassw0rd#1234\", \"givenName\": \"San\", \"surname\": \"Zhang\"}" \
+  https://tnt.apps.stormpath.io/register
+```
 ## Authentication
 ### Get Login View Model
 
@@ -137,6 +159,15 @@ Content-Type: application/x-www-form-urlencoded
 Body:
 `grant_type=password&username={username}&password={password}`
 
+**Curl command**
+```
+curl -H "application/x-www-form-urlencoded" \
+  -H "accept: application/json" \
+  -X POST \
+  -d "grant_type=password&username={username}&password={password}" \
+  https://tnt.apps.stormpath.io/oauth/token
+```
+
 ## User Context
 
 GET https://tnt.apps.stormpath.io/me
@@ -148,6 +179,13 @@ Accept: application/json
 Authorization: Bearer {access_token}
 ```
 
+**Curl command**
+```
+curl -H "content-type: application/json; charset=utf-8" \
+  -H "accept: application/json" \
+  -H "authorization: bearer {access_token}" \
+  https://tnt.apps.stormpath.io/me
+```
 ## Logging Out
 ### OAuth 2.0 Logout
 
@@ -167,5 +205,28 @@ or
 ```
 token={access_token}&token_type_hint=access_token
 ```
+**Curl command**
+```
+curl -H "content-type: application/x-www-form-urlencoded; charset=utf-8" \
+  -H "accept: application/json" \
+  -X POST \
+  -d "token={refresh_token}&token_type_hint=access_token" \
+  https://tnt.apps.stormpath.io/oauth/revoke
+```
 
 ## Email Verification
+
+POST https://tnt.apps.stormpath.io/verify
+
+Header: 
+```
+Accept: application/json
+Content-Type: text/plain; charset=utf-8
+```
+
+Body:
+```
+{
+  "login": "lchen@tntserver.com"
+}
+```
