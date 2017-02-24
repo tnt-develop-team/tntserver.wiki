@@ -82,6 +82,10 @@ Example response:
   }
 }
 ```
+**Curl command**
+```
+ curl -H "content-type: application/json" -H "accept: application/json" -H "Authorization: Bearer {access_token}" https://tnt.apps.stormpath.io/me
+```
 
 # Stormpath client api
 
