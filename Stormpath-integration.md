@@ -167,3 +167,5 @@ or
 ```
 token={access_token}&token_type_hint=access_token
 ```
+
+## Email Verification
