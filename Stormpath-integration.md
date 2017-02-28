@@ -208,6 +208,7 @@ curl -H "content-type: application/x-www-form-urlencoded; charset=utf-8" \
 
 ## Email Verification
 This function requires:
+
 1. Email verification workflow is enabled:
 ![enable email workflow](pictures/stormpath_email_workflow.png)
 
