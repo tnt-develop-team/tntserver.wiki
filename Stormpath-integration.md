@@ -207,6 +207,12 @@ curl -H "content-type: application/x-www-form-urlencoded; charset=utf-8" \
 ```
 
 ## Email Verification
+This function requires:
+1. Email verification workflow is enabled:
+![enable email workflow](pictures/stormpath_email_workflow.png)
+
+1. User status is `unverified`
+![user status unverified](pictures/stormpath_user_status.png)
 
 * **POST** https://tnt.apps.stormpath.io/verify
 * **Header:** 
