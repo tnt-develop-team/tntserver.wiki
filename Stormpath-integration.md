@@ -106,11 +106,9 @@ Only a subset of api list here. For full details check [Stormpath Client API Gui
 ## User registration
 ### Get Registration View Model
 
-GET https://tnt.apps.stormpath.io/register
-
-Header: `Accept: application/json`
-
-**Curl command**
+* **GET** https://tnt.apps.stormpath.io/register
+* **Header:** `Accept: application/json`
+* **Curl command**
 ```
 curl -H "accept: application/json" \
   https://tnt.apps.stormpath.io/register
@@ -118,48 +116,46 @@ curl -H "accept: application/json" \
 
 ### Create New Account
 
-POST https://tnt.apps.stormpath.io/register
-
-Header: `Content-Type: application/json`
-
-Body:
-
+* **POST** https://tnt.apps.stormpath.io/register
+* **Header:** `Content-Type: application/json`
+* **Body:**
 ```json
 {
-  "email": "lchen@some.com",
-  "password": "Apassw0rd!1234",
+  "email": "htxx2009@gmail.com",
+  "password": "Mn12345678#",
   "givenName": "San",
   "surname": "Zhang"
 }
 ```
-**Curl command**
+* **Curl command**
 ```
 curl -H "content-Type: application/json" \
   -X POST \
-  -d "{\"email\": \"lchen@some.com\", \"password\": \"Apassw0rd#1234\", \"givenName\": \"San\", \"surname\": \"Zhang\"}" \
+  -d "{\"email\": \"htxx2009@gmail.com\", \"password\": \"Mn12345678#\", \"givenName\": \"San\", \"surname\": \"Zhang\"}" \
   https://tnt.apps.stormpath.io/register
 ```
 ## Authentication
 ### Get Login View Model
 
-GET https://tnt.apps.stormpath.io/login
-
-Header: `Accept: application/json`
-
+* **GET** https://tnt.apps.stormpath.io/login
+* **Header:** `Accept: application/json`
+* **Curl command**
+```
+curl -H "accept: application/json" \
+  https://tnt.apps.stormpath.io/login
+```
 ### OAuth 2.0 Login 
 
-POST https://tnt.apps.stormpath.io/oauth/token
-
-Header: 
+* **POST** https://tnt.apps.stormpath.io/oauth/token
+* **Header:** 
 ```
 Accept: application/json
 Content-Type: application/x-www-form-urlencoded
 ```
-
-Body:
+* **Body:**
 `grant_type=password&username={username}&password={password}`
 
-**Curl command**
+* **Curl command**
 ```
 curl -H "application/x-www-form-urlencoded" \
   -H "accept: application/json" \
@@ -170,16 +166,14 @@ curl -H "application/x-www-form-urlencoded" \
 
 ## User Context
 
-GET https://tnt.apps.stormpath.io/me
-
-Header:
+* **GET** https://tnt.apps.stormpath.io/me
+* **Header:**
 ```
 Content-Type: application/json; charset=utf-8
 Accept: application/json
 Authorization: Bearer {access_token}
 ```
-
-**Curl command**
+* **Curl command**
 ```
 curl -H "content-type: application/json; charset=utf-8" \
   -H "accept: application/json" \
@@ -189,15 +183,13 @@ curl -H "content-type: application/json; charset=utf-8" \
 ## Logging Out
 ### OAuth 2.0 Logout
 
-POST https://tnt.apps.stormpath.io/oauth/revoke
-
-Header: 
+* **POST** https://tnt.apps.stormpath.io/oauth/revoke
+* **Header:** 
 ```
 Accept: application/json
 Content-Type: application/x-www-form-urlencoded; charset=utf-8
 ```
-
-Body:
+* **Body:**
 ```
 token={refresh_token}&token_type_hint=refresh_token
 ```
@@ -205,7 +197,7 @@ or
 ```
 token={access_token}&token_type_hint=access_token
 ```
-**Curl command**
+* **Curl command**
 ```
 curl -H "content-type: application/x-www-form-urlencoded; charset=utf-8" \
   -H "accept: application/json" \
@@ -216,17 +208,23 @@ curl -H "content-type: application/x-www-form-urlencoded; charset=utf-8" \
 
 ## Email Verification
 
-POST https://tnt.apps.stormpath.io/verify
-
-Header: 
+* **POST** https://tnt.apps.stormpath.io/verify
+* **Header:** 
 ```
 Accept: application/json
 Content-Type: text/plain; charset=utf-8
 ```
-
-Body:
+* **Body:**
 ```
 {
-  "login": "lchen@tntserver.com"
+  "login": "htxx2009@gmail.com"
 }
+```
+* **Curl command**
+```
+curl -H "content-type: application/json" \
+  -H "accept: application/json" \
+  -X POST \
+  -d "{\"login\": \"htxx2009@gmail.com\"}" \
+  https://tnt.apps.stormpath.io/verify
 ```
