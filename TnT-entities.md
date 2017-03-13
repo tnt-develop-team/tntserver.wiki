@@ -1,3 +1,4 @@
+![ER Diagram](https://docs.google.com/uc?id=0B30rTy6MoHEBUUpjQXdGUXN0bkk)
 ## User
 * id
 * userName
