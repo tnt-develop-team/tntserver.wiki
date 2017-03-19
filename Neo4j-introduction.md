@@ -1,13 +1,13 @@
 ##Run Neo4J in docker
 
 Please follow development environment setup document to run Neo4j in docker using docker-compose. 
-Docker image is just like DVD/CD disk, it does not contains any user data.
+Docker image is just like a DVD/CD disk, it does not contain any user data.
 
 When you use `docker run` or `docker-compose up` command, it will create a docker container based on the image.
-docker container just like a running vm, which contains user data. you can start/stop docker container like a vm.
+Docker container behaves just like a running vm, which contains user data. you can start/stop docker container like a vm.
 
-the user data will exists in the container until you remove the container using command.
-In our project, we remove the container when all tests finishes to wipe out all user data avoid the impact of dirty user data.
+The user data exists in the container until you remove the container using command.
+In our project, we remove the container when all tests are finished to wipe out all user data and avoid the impact of dirty user data.
 
 Here is some basic command:
 
