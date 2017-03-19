@@ -1,4 +1,4 @@
-##Run Neo4J in docker
+## Run Neo4J in docker
 
 Please follow development environment setup document to run Neo4j in docker using docker-compose. 
 Docker image is just like a DVD/CD disk, it does not contain any user data.
@@ -9,15 +9,15 @@ Docker container behaves just like a running vm, which contains user data. you c
 The user data exists in the container until you remove the container using command.
 In our project, we remove the container when all tests are finished to wipe out all user data and avoid the impact of dirty user data.
 
-Here is some basic command:
+Here are some basic commands:
 
 * `docker images` - list all images on you machine.
 * `docker ps` - list all running containers on your machine.
 * `docker ps -a ` : to list all docker containers including stopped containers
 
-##Research on the Neo4J management Web: http://localhost:7474/
+## Research on the Neo4J management Web: http://localhost:7474/
 
-##How Neo4J stores data? What is the counterpart of tables, relations.
+## How Neo4J stores data? What is the counterpart of tables, relations.
 
 ![Graph Database vs. Relational Database](https://docs.google.com/uc?id=0B30rTy6MoHEBbmc5aV9HSGgyd1U)
 
